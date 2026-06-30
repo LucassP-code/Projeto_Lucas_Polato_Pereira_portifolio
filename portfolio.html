@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas Polato Pereira | Portfólio de Projetos</title>
+  <meta name="description" content="Conheça os projetos e repositórios públicos desenvolvidos por Lucas Polato Pereira na área de tecnologia e finanças.">
+  <!-- Favicon vazio para forçar o navegador a não mostrar nenhum ícone em cache na aba -->
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Menu Superior Fixo -->
+  <header>
+    <div class="header-container">
+      <a href="sobre.html" class="logo">
+        Lucas Polato<span>.</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="sobre.html" class="nav-link">Sobre mim</a></li>
+          <li><a href="formacao.html" class="nav-link">Formação</a></li>
+          <li><a href="portfolio.html" class="nav-link active">Portfólio</a></li>
+          <li><a href="contato.html" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="acoes-topo">
+        <button class="btn-tema" id="botao-tema">Tema</button>
+
+        <button class="btn-hamburguer" id="btn-hamburguer" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal: Projetos Realizados -->
+  <main>
+    <div class="container-pagina">
+      
+      <h1 class="titulo-pagina">Meus Projetos</h1>
+
+      <div class="layout-portfolio">
+        
+        <!-- Projeto Real: App Financi -->
+        <article class="projeto-bloco">
+          <!-- Quadrado escrito Projeto Pessoal no lugar de imagens -->
+          <div class="projeto-imagem-lado">
+            <span style="font-weight: 600; color: var(--cor-texto-suave);">Projeto Pessoal</span>
+          </div>
+
+          <div class="projeto-texto-lado">
+            <div>
+              <h2>App Financi - Controle Financeiro Pessoal</h2>
+              <p>
+                Aplicativo desenvolvido para ajudar no controle e organização de despesas, receitas e cartões de crédito. O sistema foca em uma interface limpa onde o usuário pode registrar suas entradas diárias, organizar categorias de custos fixos e variáveis, e acompanhar o progresso de metas de economia.
+              </p>
+            </div>
+            
+            <!-- Link direto para o repositório público do GitHub do aluno -->
+            <a href="https://github.com/LucassP-code/app-financi" target="_blank" rel="noopener noreferrer" class="btn-github">
+              Ver Repositório no GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Projeto 2: Desenvolvimento de Agente de IA para Triagem -->
+        <article class="projeto-bloco">
+          <!-- Quadrado escrito Projeto Pessoal no lugar de imagens -->
+          <div class="projeto-imagem-lado">
+            <span style="font-weight: 600; color: var(--cor-texto-suave);">Projeto Pessoal</span>
+          </div>
+
+          <div class="projeto-texto-lado">
+            <div>
+              <h2>Protótipo de Agente de IA para Triagem</h2>
+              <p>
+                Sistema conceitual estruturado para automatizar a leitura inicial e filtragem de propostas de serviços e contratos em bancos de dados. O projeto utiliza chamadas de APIs de linguagem e Engenharia de Prompts para mitigar inconsistências operacionais e identificar riscos preliminares de forma rápida.
+              </p>
+            </div>
+            
+            <span style="font-size: 0.85rem; color: var(--cor-texto-suave); font-style: italic;">
+              Projeto proprietário desenvolvido no ambiente da Faber Techne Ltda
+            </span>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Lucas Polato Pereira. Trabalho de Fundamentos da Programação Web.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

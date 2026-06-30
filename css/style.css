@@ -1,0 +1,512 @@
+/* 
+  PORTFÓLIO - LUCAS POLATO PEREIRA
+  ARQUIVO DE ESTILOS CSS
+*/
+
+/* Fontes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap');
+
+/* Variáveis de cores para os temas Claro e Escuro */
+:root {
+  --fundo-site: #f1f5f9;
+  --fundo-menu: #ffffff;
+  --fundo-cartao: #ffffff;
+  --cor-texto: #1e293b;
+  --cor-texto-suave: #64748b;
+  --cor-azul: #2563eb;
+  --cor-azul-hover: #1d4ed8;
+  --cor-borda: #cbd5e1;
+  --cor-sombra: rgba(0, 0, 0, 0.05);
+  --cor-erro: #dc2626;
+  --cor-sucesso: #16a34a;
+}
+
+body.tema-escuro {
+  --fundo-site: #0f172a;
+  --fundo-menu: #1e293b;
+  --fundo-cartao: #1e293b;
+  --cor-texto: #f8fafc;
+  --cor-texto-suave: #94a3b8;
+  --cor-azul: #3b82f6;
+  --cor-azul-hover: #60a5fa;
+  --cor-borda: #334155;
+  --cor-sombra: rgba(0, 0, 0, 0.25);
+}
+
+/* Reset básico de espaçamentos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--fundo-site);
+  color: var(--cor-texto);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.6;
+}
+
+/* --- Cabeçalho e Menu --- */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--fundo-menu);
+  border-bottom: 1px solid var(--cor-borda);
+  box-shadow: 0 1px 5px var(--cor-sombra);
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--cor-azul);
+  text-decoration: none;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 1.2rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--cor-texto-suave);
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--cor-azul);
+  background-color: rgba(37, 99, 235, 0.05);
+}
+
+.nav-link.active {
+  color: #ffffff;
+  background-color: var(--cor-azul);
+}
+
+.acoes-topo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+/* Botão textual do alternador de tema */
+.btn-tema {
+  background-color: var(--fundo-site);
+  border: 1px solid var(--cor-borda);
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  color: var(--cor-texto);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 1px 2px var(--cor-sombra);
+}
+
+.btn-tema:hover {
+  border-color: var(--cor-azul);
+  background-color: rgba(37, 99, 235, 0.05);
+}
+
+/* Botão hambúrguer para celular */
+.btn-hamburguer {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 28px;
+  height: 28px;
+}
+
+.btn-hamburguer span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: var(--cor-texto);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* --- Layout de Conteúdo Principal --- */
+main {
+  flex: 1;
+  margin-top: 70px;
+  padding: 2rem 1rem;
+}
+
+.container-pagina {
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.titulo-pagina {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--cor-azul);
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--cor-azul);
+  padding-bottom: 0.4rem;
+  display: inline-block;
+}
+
+/* --- Seção: Sobre Mim (index.html / sobre.html) --- */
+.layout-sobre {
+  background-color: var(--fundo-cartao);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px var(--cor-sombra);
+}
+
+.sobre-texto-bloco h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--cor-texto);
+}
+
+.sobre-texto-bloco p {
+  margin-bottom: 1rem;
+  color: var(--cor-texto);
+  font-size: 0.98rem;
+  text-align: justify;
+}
+
+.informacoes-contato-lista {
+  border-top: 1px solid var(--cor-borda);
+  padding-top: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+.informacoes-contato-lista h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+  color: var(--cor-azul);
+}
+
+.informacoes-contato-lista ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.informacoes-contato-lista li {
+  font-size: 0.92rem;
+}
+
+/* --- Seção: Formação (formacao.html) --- */
+.layout-formacao {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cartao-geral {
+  background-color: var(--fundo-cartao);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 1.8rem;
+  box-shadow: 0 2px 8px var(--cor-sombra);
+}
+
+.titulo-secao-interna {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.3rem;
+  color: var(--cor-texto);
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.lista-formacao {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.item-formacao {
+  border-left: 2px solid var(--cor-azul);
+  padding-left: 1rem;
+}
+
+.item-formacao h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--cor-texto);
+}
+
+.item-formacao .subinfo {
+  font-size: 0.85rem;
+  color: var(--cor-texto-suave);
+  margin-bottom: 0.4rem;
+}
+
+.item-formacao p {
+  font-size: 0.92rem;
+  color: var(--cor-texto);
+}
+
+.grade-habilidades {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+  list-style-position: inside;
+  padding-left: 0.5rem;
+}
+
+.grade-habilidades li {
+  font-size: 0.92rem;
+  color: var(--cor-texto);
+}
+
+/* --- Seção: Portfólio (portfolio.html) --- */
+.layout-portfolio {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.projeto-bloco {
+  background-color: var(--fundo-cartao);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 1.8rem;
+  box-shadow: 0 2px 8px var(--cor-sombra);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.projeto-bloco h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.3rem;
+  color: var(--cor-texto);
+}
+
+.projeto-bloco p {
+  font-size: 0.92rem;
+  color: var(--cor-texto-suave);
+  line-height: 1.5;
+}
+
+.btn-github {
+  display: inline-block;
+  background-color: var(--cor-azul);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  align-self: flex-start;
+  transition: background-color 0.2s ease;
+}
+
+.btn-github:hover {
+  background-color: var(--cor-azul-hover);
+}
+
+/* --- Seção: Contato (contato.html) --- */
+.formulario-caixa {
+  background-color: var(--fundo-cartao);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px var(--cor-sombra);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.formulario-grupo {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.formulario-grupo label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--cor-texto);
+}
+
+.formulario-grupo input,
+.formulario-grupo textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 4px;
+  background-color: var(--fundo-site);
+  color: var(--cor-texto);
+  font-family: inherit;
+  font-size: 0.92rem;
+  outline: none;
+}
+
+.formulario-grupo input:focus,
+.formulario-grupo textarea:focus {
+  border-color: var(--cor-azul);
+}
+
+.formulario-grupo textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.erro-mensagem-campo {
+  font-size: 0.8rem;
+  color: var(--cor-erro);
+  font-weight: 500;
+  display: none;
+}
+
+.btn-submit-contato {
+  width: 100%;
+  background-color: var(--cor-azul);
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-submit-contato:hover {
+  background-color: var(--cor-azul-hover);
+}
+
+/* --- Modal Dialog de Confirmação --- */
+.modal-confirmacao {
+  margin: auto;
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  background-color: var(--fundo-cartao);
+  color: var(--cor-texto);
+  padding: 2rem;
+  max-width: 360px;
+  width: 90%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  outline: none;
+}
+
+.modal-confirmacao::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-conteudo-internos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.modal-conteudo-internos h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  color: var(--cor-texto);
+}
+
+.modal-conteudo-internos p {
+  font-size: 0.9rem;
+  color: var(--cor-texto-suave);
+}
+
+.btn-fechar-modal-acao {
+  background-color: var(--cor-sucesso);
+  color: #ffffff;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+/* --- Rodapé --- */
+footer {
+  background-color: var(--fundo-menu);
+  border-top: 1px solid var(--cor-borda);
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--cor-texto-suave);
+}
+
+/* --- Responsividade --- */
+@media (max-width: 768px) {
+  .btn-hamburguer {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 60px;
+    right: -100%;
+    width: 180px;
+    height: calc(100vh - 60px);
+    background-color: var(--fundo-menu);
+    border-left: 1px solid var(--cor-borda);
+    flex-direction: column;
+    padding: 1.5rem 1rem;
+    gap: 1rem;
+    transition: right 0.25s ease;
+    box-shadow: -2px 2px 5px var(--cor-sombra);
+  }
+
+  .nav-menu.aberto {
+    right: 0;
+  }
+
+  .btn-hamburguer.ativo span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .btn-hamburguer.ativo span:nth-child(2) {
+    opacity: 0;
+  }
+  .btn-hamburguer.ativo span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .nav-link {
+    display: block;
+    width: 100%;
+  }
+
+  .grade-habilidades {
+    grid-template-columns: 1fr;
+  }
+}

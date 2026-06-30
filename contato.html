@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas Polato Pereira | Contato</title>
+  <meta name="description" content="Entre em contato com Lucas Polato Pereira. Envie uma mensagem e responderemos o mais breve possível.">
+  <!-- Favicon vazio para forçar o navegador a não mostrar nenhum ícone em cache na aba -->
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Menu Superior Fixo -->
+  <header>
+    <div class="header-container">
+      <a href="sobre.html" class="logo">
+        Lucas Polato<span>.</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="sobre.html" class="nav-link">Sobre mim</a></li>
+          <li><a href="formacao.html" class="nav-link">Formação</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfólio</a></li>
+          <li><a href="contato.html" class="nav-link active">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="acoes-topo">
+        <button class="btn-tema" id="botao-tema">Tema</button>
+
+        <button class="btn-hamburguer" id="btn-hamburguer" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal: Formulário de Contato -->
+  <main>
+    <div class="container-pagina">
+      
+      <h1 class="titulo-pagina">Contato</h1>
+
+      <div class="formulario-caixa">
+        
+        <!-- Formulário de envio com escuta de evento de submit no JS -->
+        <form id="formulario-contato" novalidate>
+          
+          <div class="formulario-grupo">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+            <span class="erro-mensagem-campo" id="erro-nome"></span>
+          </div>
+
+          <div class="formulario-grupo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@dominio.com">
+            <span class="erro-mensagem-campo" id="erro-email"></span>
+          </div>
+
+          <div class="formulario-grupo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem"></textarea>
+            <span class="erro-mensagem-campo" id="erro-mensagem"></span>
+          </div>
+
+          <button type="submit" class="btn-submit-contato">Enviar Mensagem</button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Modal Dialog de sucesso nativa do HTML5 (abre via JS) -->
+  <dialog id="modal-sucesso" class="modal-confirmacao">
+    <div class="modal-conteudo-internos">
+      <h3>Mensagem Enviada</h3>
+      <p>Sua mensagem foi validada e enviada com sucesso. Lucas Polato Pereira entrará em contato em breve.</p>
+      <button id="btn-fechar-modal" class="btn-fechar-modal-acao">Fechar Janela</button>
+    </div>
+  </dialog>
+
+  <footer>
+    <p>&copy; 2026 - Lucas Polato Pereira. Trabalho de Fundamentos da Programação Web.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
